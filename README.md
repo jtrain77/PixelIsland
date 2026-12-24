@@ -17,13 +17,15 @@ Needs Android 12 or later and a front camera in the middle of the screen. It's b
 
 **Seeing each notification twice?** Android shows its own pop-up as well. Go to **Alerts → Double pop-ups** to turn those off, either app by app or all at once with a computer. If you use the computer method, turn **Hide Android's pop-ups** off before uninstalling so they come back.
 
+**Ask AI:** hold the power button or use a camera gesture to ask Gemini, ChatGPT or Claude and see the answer in the island. Ask out loud and it answers out loud. Go to **Features → Ask AI** to set it up. You need your own key for the AI you pick (Gemini's is free).
+
 If the pill doesn't line up with your camera, go to **Look → Fit to camera**.
 
 ## Privacy
 
 **What it can see:** your notifications and what's playing, which app is open, when you copy something, and volume button presses. Calendar, photos, Bluetooth, microphone and location only if you allow them.
 
-**What leaves your phone:** your approximate location or city goes to Open-Meteo for the weather, and Android looks up the name of your town. Live sports asks ESPN for scores. If you use Android backup, it may include the app's settings. The app sends nothing else. There are no accounts, ads or tracking.
+**What leaves your phone:** your approximate location or city goes to Open-Meteo for the weather, and Android looks up the name of your town. Live sports asks ESPN for scores. Ask AI sends your question to the AI you picked, along with your town's forecast if you ask about the weather. A Gemini or ChatGPT voice also gets the text it reads out. If you use Android backup, it may include the app's settings. The app sends nothing else. There are no accounts, ads or tracking.
 
 ## Updates and removal
 
